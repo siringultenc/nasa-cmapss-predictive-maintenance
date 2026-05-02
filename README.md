@@ -1,4 +1,5 @@
 Makine Öğrenmesi Tabanlı Kestirimci Bakım Uygulaması
+
 Bu proje, endüstriyel motor ve havacılık sistemlerindeki arızaları önceden tespit edebilmek amacıyla makine öğrenmesi algoritmaları kullanılarak geliştirilmiş bir kestirimci bakım (predictive maintenance) çalışmasıdır.
 
 Kullanılan Veri Seti: NASA CMAPSS (FD001) Turbofan Motor Veri Seti.
